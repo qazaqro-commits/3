@@ -1,0 +1,7 @@
+РИЯ, Adobe Premiere Pro жобасы
+
+1. Архивті ашып, RIYA_Premiere папкасын компьютерге сақтаңыз.
+2. Premiere Pro: New Project.
+3. File > Import > RIYA_montazh.xml
+4. "Link Media" терезесі шықса: Locate басып, video папкасынан бірінші сұраған файлды таңдаңыз. "Relink others automatically" белгісі тұрса, қалғаны өзі табылады.
+5. "RIYA montazh" секвенциясын ашыңыз. Музыканы A3 жолына қойыңыз.
