@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#eef2f8">
+<rect width="1000" height="820" fill="#0f1828"/>
+<text x="30" y="40" font-size="25" font-weight="bold">«Рия», 4-нұсқа: үстінен көрініс</text>
+<text x="30" y="70" fill="#f2cf74">Жарық қалқан</text>
+<ellipse cx="420" cy="355" rx="385" ry="265" fill="#1d252b" stroke="#ebb93f" stroke-width="5"/>
+<rect x="160" y="160" width="450" height="270" fill="#46536a" stroke="#cfd8e6"/>
+<text x="180" y="190">ҮЙДІҢ ІШІ</text>
+<rect x="195" y="423" width="85" height="14" fill="#b5793a"/><text x="150" y="465">есік</text>
+<rect x="440" y="423" width="105" height="14" fill="#ffd977"/><text x="440" y="465">терезе</text>
+<circle cx="238" cy="405" r="14" fill="#9aa63c"/><text x="172" y="380">Блогер</text>
+<circle cx="370" cy="310" r="17" fill="#5aa6ff"/><text x="395" y="316">Абылай (қап)</text>
+<circle cx="330" cy="235" r="14" fill="#c04b66"/><text x="352" y="241">Апа</text>
+<circle cx="220" cy="270" r="14" fill="#7388cc"/><text x="185" y="248">Айару</text>
+<circle cx="520" cy="390" r="12" fill="#e8c39e"/><text x="470" y="368">балалар</text>
+<path d="M248 393L352 320" stroke="#9fd2ff" stroke-width="3" stroke-dasharray="7 6"/>
+<rect x="300" y="495" width="80" height="100" rx="12" fill="#222"  stroke="#cfd8e6"/><text x="395" y="550">Көлік</text>
+<circle cx="796" cy="410" r="20" fill="none" stroke="#ff6a3c" stroke-width="6"/>
+<path d="M950 440L700 395" stroke="#ff6a3c" stroke-width="5" stroke-dasharray="10 7"/>
+<path d="M690 393l24-8-4 22z" fill="#ff6a3c"/>
+<text x="818" y="345" fill="#ff9a78" font-weight="bold">БІР НҮКТЕ</text>
+<text x="800" y="480" fill="#ff9a78">9: қолы күйеді</text>
+<text x="800" y="506" fill="#ff9a78">17: жыртылады</text>
+<text x="800" y="532" fill="#ff9a78">18: кіреді</text>
+<text x="800" y="558" fill="#ff9a78">24: қашады</text>
+<path d="M785 415L550 432" stroke="#ffd977" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="625" y="455" fill="#ffd977" font-size="16">9а: ішке қарайды</text>
+<rect y="670" width="1000" height="80" fill="#33415a"/><text x="30" y="717">ЖОЛ</text>
+<path d="M420 690l-20 35h40z" fill="#fff"/><text x="450" y="717">9, 17, 18, 24-кадрдың камерасы, бір орында</text>
+<text x="30" y="790" fill="#9fd2ff">Көк үзік сызық: блогер телефонының бағыты</text>
+</svg>
