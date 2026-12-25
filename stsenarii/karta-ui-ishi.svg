@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#eef2f8">
+<rect width="1000" height="1000" fill="#0f1828"/>
+<text x="40" y="48" font-size="27" font-weight="bold">Үйдің іші: тар бөлме, 3 × 3,5 метр (үстінен)</text>
+<rect x="230" y="150" width="540" height="560" fill="#4a3a2c" stroke="#e6d3b3" stroke-width="10"/>
+<rect x="470" y="143" width="170" height="15" fill="#5aa6ff"/><text x="440" y="128" fill="#9fd2ff">терезе (көк контур жарық)</text>
+<rect x="223" y="330" width="15" height="130" fill="#ffffff"/><text x="70" y="320">есік</text>
+<circle cx="205" cy="395" r="24" fill="#c9a227"/><text x="60" y="402">Блогер</text>
+<rect x="390" y="400" width="210" height="110" rx="8" fill="#a8753f"/><text x="412" y="462" font-size="18">үстел, азық-түлік</text>
+<circle cx="490" cy="345" r="30" fill="#5aa6ff"/><text x="375" y="300">Абылай</text>
+<circle cx="665" cy="420" r="26" fill="#c04b66"/><text x="640" y="385">Апа</text>
+<rect x="680" y="560" width="82" height="110" fill="#7a2a1a" stroke="#ff6a3c" stroke-width="4"/><text x="690" y="622">пеш</text>
+<circle cx="495" cy="455" r="62" fill="none" stroke="#ffd977" stroke-width="3" stroke-dasharray="6 6"/><text x="395" y="545" fill="#ffd977" font-size="18">төбеде шам</text>
+<circle cx="600" cy="235" r="20" fill="none" stroke="#9be58a" stroke-width="4"/><text x="628" y="225" fill="#9be58a" font-size="18">тәубе:</text><text x="628" y="249" fill="#9be58a" font-size="18">тізерлейді</text>
+<path d="M232 390L455 350" stroke="#9fd2ff" stroke-width="3" stroke-dasharray="8 7"/>
+<g fill="#fff"><path d="M470 690l22-40 22 40z"/><path d="M300 640l45-12-20 42z"/><path d="M640 340l-44-14 6 40z" transform="rotate(-12 620 340)"/></g>
+<text x="522" y="688" font-size="18">А: жалпы, крупный</text><text x="250" y="690" font-size="18">Б: Абылай крупный</text>
+<text x="300" y="590" font-size="18" fill="#ffe9b0">жұмсақ алдыңғы жарық (кадрға түспейді)</text>
+<text x="655" y="330" font-size="18">В</text>
+<text x="40" y="770">Б: Абылайдың өте жақын кадры. В: Абылайдың артынан есікке.</text>
+<text x="40" y="808">Камера тек төменгі жақта жүреді, сондықтан сол мен оң ауыспайды.</text>
+<text x="40" y="846" fill="#9fd2ff">Блогер әрқашан СОЛДА, Апа ОҢДА, Абылай ортада, үстел артында.</text>
+<text x="40" y="884">Блогер табалдырықтан аттамайды. Үстел мен пеш орнынан қозғалмайды.</text>
+</svg>
