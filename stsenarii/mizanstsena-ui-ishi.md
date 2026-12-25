@@ -27,3 +27,8 @@
 | 22–30 | **Абылайдың ішкі дауысы** | аузы жабық, ойланып күлімсірейді | жоқ | артында, бұлыңғыр |
 
 Ереже: блогер сөйлегенде Абылайдың аузы кадрға түспейді.
+
+## Абылайдың беті (әр промптқа)
+> ABYLAI, exactly the man from the photos. NO BEARD: he is clean-shaven, cheeks, jaw, chin and neck are smooth bare skin in every shot.
+
+«beard», «moustache», «stubble» сөздері сипаттамаға қосылмайды: модель сақалды қоюлатып жібереді.
