@@ -190,3 +190,44 @@ REALISM: real physics, natural human speed, practical creature effects quality, 
 SOUND: heavy tyres on wet asphalt, a soft brake, the voices, the slow clicking of the hazard lights, deep bell-like booms and electric crackle at every blow, heavy running steps, a growl, at the end sudden silence. No music.
 The picture has no text except the car plates, no subtitles, no logos.
 ```
+
+
+## 2-бөлік, дәу жын нұсқасы (Muse Video 2.0, 10 с)
+
+Жаңа ережелер:
+- Жын дәу: бойы 3,5 метрдей, көліктің төбесі беліне жетеді. Бойын көрсететін үлгі кадр бөлек тіркеледі.
+- Соққылары баяу әрі өте ауыр, жер дірілдейді, дыбысы жуан «дуф».
+- Абылай іште жайбарақат: соққылардан кейін кенет тыныштық.
+- Басқа көлік бұрылыс шамын жағып, адам жүрісіндей баяу кіреді. Абылай қатты тежемейді, жай баяулап тоқтайды.
+- Монтаж реті: көлік баяулайды, «Өтіңіз, өтіңіз», ақ көлік кіреді, қарт кісі өтеді, дәу жын соғады, Абылай жымияды.
+
+```text
+A 10-second sequence of a big-budget dark fantasy horror film, photoreal live-action, vertical 9:16, FIVE shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter. The idea: a patient man calmly lets another car merge in front of him; outside his shield of golden light a GIANT jinn beats on it with terrible heavy blows and cannot get in, and the man inside is completely relaxed.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 24 mm, 32 mm, 75 mm and 100 mm. Crystal clear, bright, vivid, clean picture with rich colours, razor sharp detail, no haze, no noise. Tall OVAL bokeh. Deep clean blacks.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front, image 3 his real profile. Image 4 shows his clothes, his place in the car and the LIGHT on his face. Image 5 is his car, the golden dome and the street. Image 6 is the view from his seat and the white car. Image 7 shows the face, skin and robe of the JINN. Image 8 shows ONLY the SIZE of the jinn next to the car: he is a giant, take his size from image 8, not his pose and not the quality of the picture. Audio 1 is the voice of the jinn, but deeper, lower and bigger.
+
+THE JINN IS A GIANT, very important: only ONE, about three and a half metres tall, almost twice as high as the SUV. When he stands beside the car, the roof of the SUV reaches only to his waist. Massive broad shoulders, thick long arms, fists as big as a car wheel, a heavy chest, a bull neck; grey cracked skin, bald, two horns, pointed ears, burning dark red eyes, a sleeveless torn black robe. He is slow and enormously heavy, like a real giant weighing a ton: the ground trembles under his steps, dust and wet snow jump up from the asphalt, the camera shakes with every step. Truly terrifying, like in an expensive horror film, practical creature effects, real skin, sweat, saliva. He always stands with his feet on the ground OUTSIDE the golden dome, never falls, never gets inside, never touches the car. People do not see him.
+
+THE BLOWS: ruthless, he swings with his whole body from above and brings both fists down on the golden dome like sledgehammers. At every blow a dull powerful impact, a ring of golden light runs over the whole dome, sparks shower down, the dome bends slightly and holds, his fists are thrown back, and he strikes again.
+
+ABYLAI: exactly the real man of images 1, 2 and 3, recognisable at first sight: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. His face is exactly as in image 2, no beard. Do not make him fuller, thinner, older or younger. Clothes as in image 4: dark grey wool coat, black scarf, navy sweater, seat belt fastened.
+
+FILM LIGHT ON ABYLAI: he looks like a leading actor in an expensive feature film. A very large soft key light from the front right wraps evenly around his whole face, clean, fresh, luminous natural skin with fine pores; soft fill opens the eye sockets and the chin; a warm golden contour light from behind on the left draws a thin bright line on hair, ear, neck and shoulder; a clear round spark in both eyes. His face is the brightest thing in the frame, the interior behind him is darker with a few soft warm oval bokeh lights. No shadows of branches, no stripes, no spots on his face. No film equipment visible.
+
+THE CARS: real two-ton vehicles with weight and inertia, never toys, all at walking speed. Abylai's big dark grey SUV of image 5, plate 095 AHR 17, left-hand drive, Abylai alone at the wheel on the LEFT side, a whole thin transparent dome of golden light around it. He does not brake hard: he only eases off gently, the car softly slows down and stays standing. The white hatchback of image 6 is an ordinary real car with a careful driver: it is a little ahead in the right lane, its LEFT orange turn signal blinks slowly on and off, it first waits, then very slowly and carefully squeezes in to the left in front of the SUV in one smooth gentle curve, and calmly straightens in the lane. No sudden appearance, no fast turn, no sliding, no jump.
+
+0.0-3.6s SHOT 1, 32 mm, one long quiet shot over the steering wheel through the windshield, the view of image 6, both hands of Abylai rest loosely on the wheel: the white hatchback is already visible from the first frame, ahead on the right side of the picture, its left turn signal blinking. Slowly and carefully it merges to the left in front of us, exactly at the speed of a walking man. Only at 3.6 seconds it has finished the manoeuvre.
+3.6-5.4s SHOT 2, WIDE, 24 mm, low camera at the kerb looking up, handheld: the SUV stands under the golden dome, beside it towers the GIANT jinn, twice as high as the car, seen in full from head to feet. He takes one heavy step, the ground shakes, he raises both fists high above his head and smashes them down on the dome. A huge ring of light and sparks.
+5.4-7.0s SHOT 3, 32 mm, low angle from beside the car up at the giant, violent handheld shake with every hit: he strikes again with the right fist, again with the left, heavy, slow, merciless, the golden dome booms and flares, sparks rain down.
+7.0-8.4s SHOT 4, CLOSE-UP of the giant from inside the light looking up, 75 mm: his enormous furious face fills the frame behind the golden wall, his fists hammer beside it, he opens his mouth wide and roars his line.
+8.4-10.0s SHOT 5, CLOSE-UP of ABYLAI in the car, 100 mm: sudden silence. He is completely relaxed and light-hearted, shoulders loose, leaning back in the seat, he breathes out quietly, a small kind smile, mouth closed, eyes calmly on the road. He feels and hears nothing of the blows. No jinn in this shot, the street behind the windows is motionless.
+
+WHO SPEAKS: only the jinn, only in shot 4, seconds 7.1 to 8.3, a very deep, huge, hoarse monster roar: "Жол берме! Берме!" In all other shots nobody speaks, lips are closed.
+
+CAMERA MOVEMENT: handheld by an operator, calm and breathing in shots 1 and 5, shaken hard by the steps and blows in shots 2, 3 and 4. No steadicam, no gimbal, no drone.
+REALISM: real physics, no cartoon, no game look, no time lapse, nothing speeded up. Nobody looks into the lens. A hand has five fingers.
+SOUND: shot 1: quiet cabin, soft slow clicking of a turn signal. Shots 2 to 4: ground-shaking heavy steps, very deep dull thuds like a giant drum and a battering ram at every blow, electric crackle, a low terrifying growl and breathing. Shot 5: sudden silence, only a quiet breath. No music.
+The picture has no text except the car plates, no subtitles, no logos.
+```
