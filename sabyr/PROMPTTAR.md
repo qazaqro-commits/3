@@ -146,3 +146,47 @@ PROPORTIONS: natural human proportions, the head fits the body. Each man has two
 SOUND: quiet room tone in the office, soft distant traffic on the street, both voices close and clear. No music.
 The picture has no text, no subtitles and no logos. Walls and phone screens are plain.
 ```
+
+
+## 2-бөлік, түзетілген нұсқа («Жол беру», Muse Video 2.0, 10 с)
+
+Жаңа ережелер:
+- Актердің бетіне кино жарығы: алдынан үлкен жұмсақ негізгі жарық, артынан жылы контур, көзінде жылтыр. Бетінде ағаш көлеңкесі де, дақ та болмайды. Жарық үлгісі ретінде жарығы түзетілген фото тіркеледі.
+- Көлік тоқтаған соң соңына дейін қозғалмайды, терезе сыртындағы көше де қозғалмайды.
+- Көліктің салмағы сезіледі: баяу, екпінмен, тежегенде алды төмен түседі.
+- Жын құламайды, ұшпайды: жерде жүгіріп, нұрды қайта-қайта соғады, ішке кірмейді.
+- Монтажда: ақ көлік 1,55 есе баяулатылды, шамдары жыпылықтайды, қарт кісінің кадрлары алғашқы нұсқадан қосылды.
+
+```text
+A 10-second sequence of a big-budget dark fantasy feature film, photoreal live-action, vertical 9:16, SIX shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter. The idea: a patient man has stopped and lets another car go first; outside his shield of golden light a small jinn rages and hammers against it and cannot get in.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 32 mm, 75 mm and 100 mm. Crystal clear, bright, vivid, clean aesthetic picture with rich colours, razor sharp detail, no haze, no noise, no dull grey tones. Tall OVAL bokeh. Deep clean blacks.
+
+FILM LIGHTING ON ABYLAI, the most important thing of this scene: he looks like a leading actor in an expensive feature film. A professional lighting crew has lit him, exactly as in image 4, and the result looks natural and beautiful. KEY: a very large soft diffused light from the front right wraps evenly around his whole face; the skin is clean, fresh, healthy and luminous, with natural colour and fine pores, softly modelled. His face is clearly the brightest thing in the frame. FILL: soft light from below the dashboard opens the eye sockets, the cheeks and the chin. CONTOUR: a warm golden light from behind on the left draws a thin bright line on hair, ear, neck and shoulder; a thin cool line from the window on the right. EYES: a clear round spark in both eyes. SMALL DETAILS: a few soft warm out-of-focus lights of the street behind him, a faint warm glow of the instruments. The interior behind him is darker, so that he stands out. His skin is never dark, never dirty, never grey, never patchy: NO shadows of branches, no stripes and no spots of shadow on his face. Once, in shot 6, a small delicate anamorphic light flare glides through the corner of the frame, never across his face. No lamp or film equipment is visible.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front, image 3 his real profile. Image 4 shows his clothes, his place in the car and the LIGHT on his face. Image 5 is his car, the golden dome and the street. Image 6 is the view from his seat at the white car. Image 7 is the SMALL JINN. Audio 1 is the voice of Abylai, audio 2 is the voice of the jinn.
+
+ABYLAI: exactly the real man of images 1, 2 and 3, recognisable at first sight: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. His face is exactly as in image 2, no beard. Do not make him fuller, thinner, older or younger. Clothes as in image 4: dark grey wool coat, black scarf, navy sweater, seat belt fastened.
+
+HIS CAR: the big dark grey SUV of image 5, plate 095 AHR 17, left-hand drive, Abylai alone at the wheel on the LEFT side. A whole, unbroken thin transparent dome of golden light surrounds the car.
+
+THE SUV STANDS STILL. After shot 1 it is parked and does not move by a single centimetre until the end. In shots 2, 3 and 6 the camera is inside the standing car: the street, trees and houses behind all windows are completely motionless, no passing background, no parallax. The wheels do not turn.
+
+REAL WEIGHT OF THE CARS: they are real two-ton vehicles, never toys. They move slowly, at walking speed, with inertia: they start gently, the body leans a little in the curve, the suspension sinks when braking, the tyres press on the wet asphalt. No sudden jumps, no sliding, no quick turning on the spot.
+
+THE JINN: only ONE, thin, strong, grey cracked skin, bald, two short horns, pointed ears, burning dark red eyes, sleeveless torn black robe. Truly frightening, like in a horror film: a real actor in practical make-up, tense muscles, heavy blows, every hit has force. He stays on his feet on the ground the whole time, he does not fall, does not fly, does not jump into the air. He is always OUTSIDE the golden dome, never touches the car. People do not see him.
+
+0.0-1.6s SHOT 1, 32 mm, low at the roadside, handheld: the heavy SUV rolls slowly towards us, brakes softly, the bonnet sinks a little, the car comes to a complete stop and stands.
+1.6-4.0s SHOT 2, CLOSE-UP of ABYLAI at the wheel of the standing car, 75 mm, his bright clean face fills the frame: he looks to the right through the windshield, lifts his open hand in a friendly gesture and says his line with a warm smile.
+4.0-6.2s SHOT 3, 32 mm, the view of image 6 from the standing car: the white hatchback, plate 384 SAM 17, turns in from the right slowly and heavily at walking speed and drives calmly away in its lane, both its orange hazard lights blink on and off, on and off.
+6.2-7.6s SHOT 4, MEDIUM, 32 mm, fast shaky handheld like in a fight scene, the operator runs behind him: the jinn runs hard on the ground along the golden wall beside the standing car and strikes it with his fist, runs on, strikes again with his claws. At every blow a ring of golden light and sparks bursts from the wall and throws his arm back, and at once he attacks again.
+7.6-8.9s SHOT 5, CLOSE-UP of the jinn from inside the light, 75 mm, shaking with every blow: his furious face and fists right in front of the golden wall, he hammers against it again and again, veins stand out on his neck, spit flies, he roars his line.
+8.9-10.0s SHOT 6, CLOSE-UP of ABYLAI in the standing car, 100 mm: beautiful, calm and bright, mouth closed, a small kind smile, he nods to the other driver. He hears nothing. No jinn in this shot.
+
+WHO SPEAKS: in shot 2, seconds 1.8 to 3.9, only Abylai, calm and kind with the voice of audio 1, lips match the Kazakh words: "Өтіңіз, өтіңіз. Асықпаймыз." In shot 5, seconds 7.7 to 8.9, only the jinn, a hoarse frightening roar with the voice of audio 2: "Жол берме! Берме!" In all other shots nobody speaks.
+
+CAMERA MOVEMENT: handheld by an operator, alive and breathing in every shot, hard shocks only with the blows of the jinn. No steadicam, no gimbal, no drone.
+REALISM: real physics, natural human speed, practical creature effects quality, no cartoon, no game look, no time lapse, nothing speeded up. Nobody looks into the lens. A hand has five fingers.
+SOUND: heavy tyres on wet asphalt, a soft brake, the voices, the slow clicking of the hazard lights, deep bell-like booms and electric crackle at every blow, heavy running steps, a growl, at the end sudden silence. No music.
+The picture has no text except the car plates, no subtitles, no logos.
+```
