@@ -26,13 +26,15 @@
 
 ## 1-бөлік. Қоңырау (0–10 секунд)
 
+Жасалды: 10 кредит. Сабақ: көк жарық жолағы көздің үстінен өтіп кетті, сондықтан келесі промпттарда «never across a face» деп жазылады. Көше фоны екі кадрда екі түрлі шықты: келесіде бір ғана орынның референсі беріледі.
+
 Аббас: «Ассалаумағалейкум, Абеке! Бір мұқтаж отбасы бар екен. Компаниямыздың атынан көмектессек деп едім.»
 Абылай: «Уағалейкумассалам, Аббас! Не керек екен?»
 
 ```text
 A 10-second scene of a big-budget live-action feature film, photoreal, vertical 9:16, FOUR shots with hard cuts at the given seconds. A phone call between two friends in two different places: Abbas is in his office, Abylai is outside next to his car. They are never in the same frame. The idea: a warm, simple invitation to do a good deed.
 
-LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 40 mm, 75 mm and 100 mm, wide open. Crystal clear picture, razor sharp eyes, fine natural skin texture, no haze, no noise. Very shallow depth of field, tall OVAL bokeh, one thin horizontal blue flare streak from the low sun. Rich clean saturated colors, deep clean blacks: warm gold against cold blue.
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 40 mm, 75 mm and 100 mm, wide open. Crystal clear picture, razor sharp eyes, fine natural skin texture, no haze, no noise. Very shallow depth of field, tall OVAL bokeh, one thin faint horizontal blue flare streak near the top edge of the frame, never across a face. Rich clean saturated colors, deep clean blacks: warm gold against cold blue.
 
 TIME AND WEATHER, the same in every shot: magic hour, the sun is very low, minutes before sunset. Light winter, about minus two degrees. Outside the asphalt is wet, a little old snow lies only along the curb and on the grass. The air is still, nothing falls from the sky.
 
