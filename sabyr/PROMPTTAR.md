@@ -7,6 +7,8 @@
 | Уақыты | Күн батар алдындағы «режим». Күн төмен, жылы алтын. Көлеңке суық көк |
 | Ауа райы | Жеңіл қыс, шамамен −2. Асфальт ылғал, жиегінде аздап қар. Жауын да, қар жауу да жоқ. Ауыздан әлсіз бу шығады |
 | Камера | ARRI Alexa 35, 2x анаморфот: 40, 75, 100 мм |
+| Камера қозғалысы | Экшенде қол камера: төбелес түсіргендей аздап дірілдеп тұрады. Стедикам, тегіс сырғу, штатив жоқ. Детальдар мен ірі пландар міндетті |
+| Абылайдың беті | Әр видеоға түпнұсқа коллажы, алдынан және қырынан түскен фотосы бірге тіркеледі |
 | Түс | Жылы сары мен суық көк. Шаш пен иықта анық контур жарық. Қара түс таза, бет анық |
 | Қозғалыс | Қазақстанда көлік жолдың ОҢ жағымен жүреді |
 | Абылайдың көлігі | Қара-сұр үлкен джип, 095 AHR 17. Руль СОЛ жақта. Есігі алға қарай ашылады |
@@ -26,6 +28,43 @@
 - **Сапа:** бет, қол, саусақ, нөмір, руль жағы, киім, ауа райы бірдей ме?
 
 > Назар: сценарий тәртібі өзгерді. Төмендегі қоңырау промпты енді 3-сахнаға жатады. Абылай көшеде емес, рульде сөйлеседі, сөздері де жаңа. Ондағы «broad face, full cheeks, wide strong jaw» деген сөздер Абылайдың бетін жалпайтып жібереді, алынады. Видеоға дейін қайта жазылады.
+
+## 1-бөлік. Нұр: экшен нұсқа (7 кадр)
+
+Тіркелетіні: 1 Абылайдың коллажы, 2 беті, 3 қыры, 4 көлік ішіндегі фотосы, 5 нұр ішіндегі көлік, 6 кіші жын, аудио: кіші жынның дауысы.
+
+```
+A 10-second ACTION sequence of a big-budget dark fantasy feature film, photoreal live-action, vertical 9:16, SEVEN fast shots with hard cuts at the given seconds, filmed and edited like a fight scene. Magic hour in Shymkent, Kazakhstan, light winter. The idea: a patient man drives home inside a shield of golden light; a small jinn attacks the car with all his strength and cannot get in.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 32 mm, 75 mm and 100 mm macro. Crystal clear picture, razor sharp detail, real skin with pores, no haze, no noise, natural motion blur only on the fastest objects, tall OVAL bokeh. Deep clean blacks, rich gold against cold teal blue.
+
+CAMERA MOVEMENT, very important: everything is filmed HANDHELD by an operator who runs with the action, as in a real fight scene. The frame constantly shakes a little, breathes, corrects itself, whips after the movement, and gets a hard jolt at the hit. No steadicam, no gimbal, no drone, no smooth gliding, no locked tripod shot. The main object stays sharp and readable.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front, image 3 his real profile. Image 4 shows his clothes and his place in the car. Image 5 is the car, the golden dome and the street. Image 6 is the SMALL JINN. Audio 1 is the voice of the jinn.
+
+ABYLAI: exactly the real man of images 1, 2 and 3, recognisable at first sight, as if the same person had been filmed: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. The bare skin of his face is exactly as in image 2, no beard. Do not make him prettier, fuller, thinner, older or younger. Clothes as in image 4: dark grey wool coat, black scarf, navy sweater, seat belt fastened. The blue suit is not worn.
+
+THE JINN: only ONE, thin, grey cracked skin, bald, two short horns, pointed ears, dark red eyes, sleeveless torn black robe. His face never changes. He is always OUTSIDE the golden dome, on the LEFT side of the road; he never touches the car and never gets inside.
+
+THE CAR: the big dark grey SUV of image 5, plate 095 AHR 17, left-hand drive, Abylai alone at the wheel on the LEFT side of the car. A whole, unbroken thin transparent dome of golden light surrounds the car and moves with it.
+
+PLACE: the avenue of image 5: tall bare plane trees with whitewashed trunks, old apartment blocks, wet asphalt, snow and dry leaves at the roadside, right-hand traffic.
+
+0.0-1.3s SHOT 1, DETAIL, 32 mm, camera a hand's width above the asphalt, handheld: the front wheel of the SUV rushes past close to the lens, water and golden light spray up, dry leaves whirl after it.
+1.3-2.8s SHOT 2, 32 mm, the operator runs right behind the jinn: on all fours he races between the tree trunks parallel to the shining car, claws tear up snow and leaves, trunks flash past the lens.
+2.8-3.5s SHOT 3, EXTREME CLOSE-UP, 100 mm: his dark red eyes and bared teeth in the run, golden light flickers over his skin.
+3.5-4.9s SHOT 4, MEDIUM, 32 mm, low, whip pan with the jump: he leaps with his whole body at the car and crashes into the dome. A blinding ring of golden light spreads from the point of contact, sparks fly at the lens, the camera is jolted hard.
+4.9-6.6s SHOT 5, CLOSE-UP, 75 mm, handheld from inside the light: his face and both palms pressed against the golden wall, the skin of the palms smokes and glows, he screams his line in pain.
+6.6-7.9s SHOT 6, MEDIUM, 32 mm: the light hurls him back, he flies through the air over the roadside, hits the ground, rolls through snow and leaves straight towards the camera, a cloud of white powder covers the lens.
+7.9-10.0s SHOT 7, CLOSE-UP of ABYLAI at the wheel, 75 mm, sudden silence, handheld and breathing with the movement of the car: his real face fills the frame, three quarter view, warm sunset light and the shadows of the trees run over it. He looks at the road, absolutely calm, mouth closed, the hint of a smile. He has noticed nothing. No jinn in this shot.
+
+WHO SPEAKS: only the jinn, in shot 5, seconds 5.0 to 6.6, hoarse desperate scream with the voice of audio 1, his lips match the Kazakh words: "Аш! Кіргіз мені! Күйдіріп барады!" Abylai says nothing.
+
+LIGHT: magic hour, the sun has just touched the horizon, amber sky low between the trees, cold teal blue in the shadows, golden light of the dome as key on the jinn, cold contour from behind. On Abylai a soft warm key, a clear spark in both eyes, a thin golden contour on hair and shoulder. No flare across a face. No film equipment visible.
+REALISM: real weight, real snow, real water, practical creature effects quality, no cartoon, no game look. Every action happens once. Nobody looks into the lens. A hand has five fingers.
+SOUND: roaring tyres on wet asphalt, fast claws, panting, a deep bell-like boom at the hit, sizzling, the scream, a heavy fall into the snow, then sudden silence and only the quiet hum of the car. No music.
+The picture has no text except the plate, no subtitles, no logos.
+```
 
 ## Қоңырау, 2-нұсқа (ескі тәртіп)
 
