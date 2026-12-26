@@ -66,6 +66,47 @@ SOUND: roaring tyres on wet asphalt, fast claws, panting, a deep bell-like boom 
 The picture has no text except the plate, no subtitles, no logos.
 ```
 
+**Монтаж ережесі (1-бөлік):** жын нұрға тисімен бірден «жж» етіп ұшып кетеді, 1 секундтан ұзақ тұрмайды. Жын нұр ішінде көрінген кадрлар қиылды. Күйген саусақ детальі «Риядан» алынды.
+
+## 2-бөлік. Жол беру (7 кадр)
+
+Тіркелетіні: 1 коллаж, 2 беті, 3 қыры, 4 көлік ішінде, 5 нұр ішіндегі көлік, 6 ақ көлік, 7 қарт кісі, 8 кіші жын. Аудио: Абылай, кіші жын.
+
+Монтажда: ақ көліктің аварийкасы жыпылықтатылды (модель тұрақты жағып қойған), сол кадр мен жын ұшатын кадр жақындатылды.
+
+```
+A 10-second sequence of a big-budget dark fantasy feature film, photoreal live-action, vertical 9:16, SEVEN shots with hard cuts at the given seconds, many details and close-ups, energetic editing. Magic hour in Shymkent, Kazakhstan, light winter. The idea: a patient man lets others go first, and with every good deed his shield of golden light grows stronger and throws the small jinn away.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 32 mm, 75 mm and 100 mm macro. Crystal clear picture, razor sharp detail, real skin with pores, no haze, no noise, natural motion blur only on the fastest objects, tall OVAL bokeh. Deep clean blacks, rich gold against cold teal blue.
+
+CAMERA MOVEMENT, very important: everything is filmed HANDHELD by an operator. The frame is alive in every shot, shakes a little, breathes, corrects itself, and gets a hard jolt when the light hits the jinn. No steadicam, no gimbal, no drone, no smooth gliding, no locked tripod shot. The main object stays sharp and readable.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front, image 3 his real profile. Image 4 shows his clothes and his place in the car. Image 5 is his car, the golden dome and the street. Image 6 is the view from his seat at the white car. Image 7 is the OLD MAN on the zebra crossing. Image 8 is the SMALL JINN. Audio 1 is the voice of Abylai, audio 2 is the voice of the jinn.
+
+ABYLAI: exactly the real man of images 1, 2 and 3, recognisable at first sight, as if the same person had been filmed: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. The bare skin of his face is exactly as in image 2, no beard. Do not make him prettier, fuller, thinner, older or younger. Clothes as in image 4: dark grey wool coat, black scarf, navy sweater, seat belt fastened. The blue suit is not worn.
+
+HIS CAR: the big dark grey SUV of image 5 with a dark grey bonnet, plate 095 AHR 17, left-hand drive, Abylai alone at the wheel on the LEFT side of the car. A whole, unbroken thin transparent dome of golden light surrounds the car. THE WHITE CAR: the white hatchback of image 6, plate 384 SAM 17. THE OLD MAN: exactly as in image 7: white beard, fur hat, long black coat, wooden stick.
+
+THE JINN: only ONE, thin, grey cracked skin, bald, two short horns, pointed ears, dark red eyes, sleeveless torn black robe. He is always OUTSIDE the golden dome, never touches the car and never gets inside. People do not see him.
+
+PLACE: the avenue of image 5: bare plane trees with whitewashed trunks, old apartment blocks, wet asphalt, snow at the roadside, right-hand traffic.
+
+0.0-1.1s SHOT 1, DETAIL, 32 mm, camera a hand's width above the wet asphalt: the front wheel of the SUV brakes and stops right in front of the lens, water sprays, golden light glides over the asphalt.
+1.1-3.4s SHOT 2, CLOSE-UP of ABYLAI at the wheel, 75 mm, three quarter view, his real face fills the frame: he looks to the right through the windshield at a waiting car, lifts his open hand from the wheel in a friendly gesture and says his line with a warm smile.
+3.4-5.0s SHOT 3, 32 mm, the view of image 6 over his hands on the wheel: the white hatchback turns in from the right in front of him and drives ahead, both its orange hazard lights blink twice, a hand waves thank you in its rear window.
+5.0-6.7s SHOT 4, WIDE, 32 mm, low, outside: the golden dome flares up and grows, a bright wave of light runs out from it like a sea wave and hits the jinn, who was running up from the LEFT roadside; he screams his line, is swept off his feet and flies back between the tree trunks into the snow. The camera is jolted.
+6.7-7.6s SHOT 5, DETAIL, 100 mm: the tip of the wooden stick and the old man's boot step onto the white stripe of the zebra crossing on wet asphalt, behind them softly the headlights of the waiting SUV.
+7.6-8.8s SHOT 6, MEDIUM CLOSE-UP of the OLD MAN, 75 mm, on the crossing in front of the standing SUV: he puts his hand on his heart, nods gratefully and smiles, golden light on his white beard.
+8.8-10.0s SHOT 7, CLOSE-UP of ABYLAI, 75 mm: he puts his hand on his chest, nods back respectfully, mouth closed, a small kind smile, a golden glow grows warmer on his face.
+
+WHO SPEAKS: in shot 2, seconds 1.3 to 3.3, only Abylai, calm and kind with the voice of audio 1, lips match the Kazakh words: "Өтіңіз, өтіңіз. Асықпаймыз." In shot 4, seconds 5.1 to 6.6, only the jinn, hoarse desperate scream with the voice of audio 2: "Жол берме! Берме деймін!" In all other shots nobody speaks.
+
+LIGHT: magic hour, the sun has just touched the horizon, amber sky low between the trees, cold teal blue in the shadows. On Abylai a soft warm key, a clear spark in both eyes, a thin golden contour on hair and shoulder, shadows of branches on his cheek. No flare across a face. No film equipment visible.
+REALISM: real weight, real snow, real water, practical creature effects quality, no cartoon, no game look. Every action happens once. Nobody looks into the lens. A hand has five fingers.
+SOUND: tyres on wet asphalt, the short squeak of the brake, the voices, the clicking of the hazard lights, a deep warm swelling boom of the light wave, the fall into the snow, the knock of the stick on the asphalt, then a quiet warm hum. No music.
+The picture has no text except the car plates, no subtitles, no logos.
+```
+
 ## Қоңырау, 2-нұсқа (ескі тәртіп)
 
 Аббастың бекітілген кадры: Higgsfield, «Сабыр», 4-папка, eb2b90a3-a006-46bc-9dfd-8ec6713d1527 (элиталық кеңсе, телефон сол құлағында). Видеоға бірінші референс осы кадр болады.
