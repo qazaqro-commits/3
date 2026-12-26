@@ -29,7 +29,7 @@
 1-нұсқа жарамады: түрлері ұқсамады, сапасы нашар, рөлдері қате болды. Аббас – компания басшысы, Абылай оған «Абеке» дейді.
 Өзгергені: төрт кадрдың орнына үш кадр, беті тура қарайды, Аббас өз үстелінде отырады, телефоны үстелде, жарық жолағы жоқ, көше біреу ғана.
 
-Аббас: «Ассалаумағалейкум, Абылай бауырым!»
+Аббас: «Алло, Абылай бауырым! Ассалаумағалейкум!»
 Абылай: «Уағалейкумассалам, Абеке! Қалайсыз?»
 Аббас: «Жақсы. Бір мұқтаж отбасы бар екен, көмектесейік.»
 
@@ -41,14 +41,14 @@ FACES ARE THE MOST IMPORTANT THING. Images 1, 2, 3 are the real ABBAS, images 5,
 ABBAS (image 1 face from the front, image 2 face slightly turned, image 3 body from the front): short matte dry black hair with a short uneven fringe, soft oval face, full lower cheeks, straight dark eyebrows, calm brown eyes, straight nose, smooth clean-shaven skin. Blue checked suit, white shirt, dark navy tie with tiny red dots, black smart watch with a blue strap on his LEFT wrist.
 ABYLAI: solid heavy build, broad face, full cheeks, wide strong jaw, thick straight dark eyebrows, narrow dark brown eyes, a dark mole on his left cheek, short black hair combed to the side. NO BEARD, NO MOUSTACHE, NO STUBBLE: cheeks, chin, upper lip and neck are smooth bare skin, exactly the man from the photo. He wears the clothes of image 8: dark grey wool coat, black scarf, navy sweater. The blue suit in his photos is not worn.
 
-PLACES: Image 4 is Abbas sitting in his office: black leather chair, light wood wall, white window, dark desk. Image 9 is the one street where Abylai stands: bare trees and a road, blurred. Image 10 shows his car: only the big dark grey SUV. It is parked at the curb behind him, engine off, doors closed, nobody inside.
+PLACES: Image 4 shows only how Abbas sits; his old office is not used. He is now in the luxurious office of a company president: dark walnut wall panels with thin brass strips and hidden warm light, shelves with books, a tall window with the city and distant snowy mountains at golden sunset, a large polished walnut desk, a black leather chair. Image 9 is the one street where Abylai stands: bare trees and a road, blurred. Image 10 shows his car: only the big dark grey SUV. It is parked at the curb behind him, engine off, doors closed, nobody inside.
 
 CAMERA: ARRI Alexa 35, anamorphic prime lenses 75 mm and 100 mm. Perfectly sharp picture, focus locked on the eyes, real skin with pores, no smoothing, no haze, no noise. Background softly blurred with oval bokeh. No lens flare and no light streaks anywhere. Slow, steady, very small camera movement.
 
-LIGHT AND COLOR: magic hour, minutes before sunset, light winter. Large soft warm key light on the front of each face, both sides of the face are well lit and readable, a clear spark in both eyes. Clean golden contour light on hair and shoulders, cool blue only in the background. Clean, crisp, rich colors, natural skin color, deep blacks.
+LIGHT AND COLOR, made by a professional film lighting crew: magic hour, minutes before sunset, light winter. Large soft warm key light on the front of each face, both sides of the face are well lit and readable, a clear spark in both eyes. Clean golden contour light on hair and shoulders, cool blue only in the background. Clean, crisp, rich colors, natural skin color, deep blacks.
 
 WHO SPEAKS, in Kazakh, only one person at a time, lips move exactly with the words:
-Abbas, seconds 0.4 to 2.9, in shot 1, confident warm voice of a kind leader: "Ассалаумағалейкум, Абылай бауырым!"
+Abbas, seconds 0.4 to 2.9, in shot 1, confident warm voice of a kind leader: "Алло, Абылай бауырым! Ассалаумағалейкум!"
 Abylai, seconds 3.4 to 6.2, in shot 2, calm respectful voice of audio 1: "Уағалейкумассалам, Абеке! Қалайсыз?"
 Abbas, seconds 6.7 to 9.6, in shot 3, the same voice as in shot 1: "Жақсы. Бір мұқтаж отбасы бар екен, көмектесейік."
 
