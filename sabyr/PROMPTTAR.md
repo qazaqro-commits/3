@@ -24,40 +24,40 @@
 - **Оператор:** әр кадрда объектив, биіктік және қозғалыс жазылған ба?
 - **Сапа:** бет, қол, саусақ, нөмір, руль жағы, киім, ауа райы бірдей ме?
 
-## 1-бөлік. Қоңырау (0–10 секунд)
+## 1-бөлік. Қоңырау (0–10 секунд), 2-нұсқа
 
-Жасалды: 10 кредит. Сабақ: көк жарық жолағы көздің үстінен өтіп кетті, сондықтан келесі промпттарда «never across a face» деп жазылады. Көше фоны екі кадрда екі түрлі шықты: келесіде бір ғана орынның референсі беріледі.
+1-нұсқа жарамады: түрлері ұқсамады, сапасы нашар, рөлдері қате болды. Аббас – компания басшысы, Абылай оған «Абеке» дейді.
+Өзгергені: төрт кадрдың орнына үш кадр, беті тура қарайды, Аббас өз үстелінде отырады, телефоны үстелде, жарық жолағы жоқ, көше біреу ғана.
 
-Аббас: «Ассалаумағалейкум, Абеке! Бір мұқтаж отбасы бар екен. Компаниямыздың атынан көмектессек деп едім.»
-Абылай: «Уағалейкумассалам, Аббас! Не керек екен?»
+Аббас: «Ассалаумағалейкум, Абылай бауырым!»
+Абылай: «Уағалейкумассалам, Абеке! Қалайсыз?»
+Аббас: «Жақсы. Бір мұқтаж отбасы бар екен, көмектесейік.»
 
 ```text
-A 10-second scene of a big-budget live-action feature film, photoreal, vertical 9:16, FOUR shots with hard cuts at the given seconds. A phone call between two friends in two different places: Abbas is in his office, Abylai is outside next to his car. They are never in the same frame. The idea: a warm, simple invitation to do a good deed.
+A 10-second scene of a big-budget live-action feature film, photoreal, vertical 9:16, THREE shots with hard cuts at the given seconds. A phone call: Abbas, the head of a company, sits at the desk in his office; Abylai stands on a street next to his car. They are never in the same frame.
 
-LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 40 mm, 75 mm and 100 mm, wide open. Crystal clear picture, razor sharp eyes, fine natural skin texture, no haze, no noise. Very shallow depth of field, tall OVAL bokeh, one thin faint horizontal blue flare streak near the top edge of the frame, never across a face. Rich clean saturated colors, deep clean blacks: warm gold against cold blue.
+FACES ARE THE MOST IMPORTANT THING. Images 1, 2, 3 are the real ABBAS, images 5, 6, 7 are the real ABYLAI. Copy each face exactly from the photos: the same face width, eyes, eyebrows, nose, lips, chin, ears, hairline and age. Do not beautify, do not make slimmer, do not make younger, do not mix the two men. The face stays identical from the first to the last frame.
 
-TIME AND WEATHER, the same in every shot: magic hour, the sun is very low, minutes before sunset. Light winter, about minus two degrees. Outside the asphalt is wet, a little old snow lies only along the curb and on the grass. The air is still, nothing falls from the sky.
+ABBAS (image 1 face from the front, image 2 face slightly turned, image 3 at his desk): short matte dry black hair with a short uneven fringe, soft oval face, full lower cheeks, straight dark eyebrows, calm brown eyes, straight nose, smooth clean-shaven skin. Blue checked suit, white shirt, dark navy tie with tiny red dots, black smart watch with a blue strap on his LEFT wrist.
+ABYLAI: solid heavy build, broad face, full cheeks, wide strong jaw, thick straight dark eyebrows, narrow dark brown eyes, a dark mole on his left cheek, short black hair combed to the side. NO BEARD, NO MOUSTACHE, NO STUBBLE: cheeks, chin, upper lip and neck are smooth bare skin, exactly the man from the photo. He wears the clothes of image 8: dark grey wool coat, black scarf, navy sweater. The blue suit in his photos is not worn.
 
-REFERENCES: Images 1, 2 and 3 are ABBAS: face, front, and turned to the side. Image 4 shows Abbas's office: desk, black leather chair, light wood wall, white window. Images 5, 6 and 7 are ABYLAI: face from the front, profile, and a sheet with full body. The blue suit in his photos is not worn. Image 8 shows Abylai's clothes. Image 9 is the street in Shymkent. Image 10 shows Abylai's car: only the big dark grey SUV on the right side of that picture. The faces of both men are exactly the faces from the photos and never change. Audio 1 is the voice of Abylai.
+PLACES: Image 4 is the office of Abbas: black leather chair, light wood wall, white window, dark desk. Image 9 is the one street where Abylai stands: bare trees and a road, blurred. Image 10 shows his car: only the big dark grey SUV. It is parked at the curb behind him, engine off, doors closed, nobody inside.
 
-ABBAS: about thirty, slim, clean-shaven, short black hair, blue checked suit, white shirt, dark navy tie with tiny red dots, black smart watch on his LEFT wrist.
-ABYLAI: about thirty-five, solid heavy build. NO BEARD: cheeks, jaw, chin and neck are smooth bare skin. Broad face, full cheeks, wide strong jaw, straight thick dark eyebrows, narrow dark brown eyes, a dark mole on his left cheek, short black hair combed to the side. Dark grey wool coat, black scarf, navy sweater.
+CAMERA: ARRI Alexa 35, anamorphic prime lenses 75 mm and 100 mm. Perfectly sharp picture, focus locked on the eyes, real skin with pores, no smoothing, no haze, no noise. Background softly blurred with oval bokeh. No lens flare and no light streaks anywhere. Slow, steady, very small camera movement.
 
-PLACES AND EYELINES: Abbas looks to the RIGHT side of the frame in every shot. He holds a black phone in his LEFT hand at his LEFT ear, the far side from the camera, so his whole face stays visible. Abylai looks to the LEFT side of the frame in every shot. He holds a black phone in his RIGHT hand at his RIGHT ear, the far side from the camera, so his whole face stays visible. Cut together, they look at each other.
-Abylai stands on the sidewalk. His dark grey SUV is parked at the curb right behind him, engine off, all doors closed, nobody inside. The steering wheel of the car is on the LEFT side.
+LIGHT AND COLOR: magic hour, minutes before sunset, light winter. Large soft warm key light on the front of each face, both sides of the face are well lit and readable, a clear spark in both eyes. Clean golden contour light on hair and shoulders, cool blue only in the background. Clean, crisp, rich colors, natural skin color, deep blacks.
 
-WHO SPEAKS: Abbas, seconds 1.4 to 4.4, in shot 2, in Kazakh, young warm lively voice: "Ассалаумағалейкум, Абеке! Бір мұқтаж отбасы бар екен." Then, seconds 4.5 to 6.9, in shot 3, the same voice of Abbas is only heard from the phone, thin and quiet: "Компаниямыздың атынан көмектессек деп едім." During shot 3 the lips of Abylai stay closed. Abylai, seconds 7.2 to 9.7, in shot 4, in Kazakh, calm kind voice: "Уағалейкумассалам, Аббас! Не керек екен?" Only one person speaks at a time. Lips move exactly with the words.
+WHO SPEAKS, in Kazakh, only one person at a time, lips move exactly with the words:
+Abbas, seconds 0.4 to 2.9, in shot 1, confident warm voice of a kind leader: "Ассалаумағалейкум, Абылай бауырым!"
+Abylai, seconds 3.4 to 6.2, in shot 2, calm respectful voice of audio 1: "Уағалейкумассалам, Абеке! Қалайсыз?"
+Abbas, seconds 6.7 to 9.6, in shot 3, the same voice as in shot 1: "Жақсы. Бір мұқтаж отбасы бар екен, көмектесейік."
 
-0.0-1.3s SHOT 1, MEDIUM WIDE, 40 mm, eye level, slow push in: Abbas stands behind his desk at the office window, golden sunset light falls through the window onto him. He raises the phone to his left ear once. The right hand rests on the back of the black chair.
-1.3-4.4s SHOT 2, CLOSE-UP of Abbas, 100 mm, eye level, the frame breathes gently: he speaks with a light smile, his eyebrows rise a little on the word about the family, he is moved by it.
-4.4-7.0s SHOT 3, MEDIUM SHOT of Abylai, 75 mm, chest height, slow slide from the right to the left: he stands beside his SUV with the phone at his right ear and listens, his left hand is in the coat pocket. He becomes attentive and nods once. Far behind him, soft in the bokeh, two cars drive slowly, about 30 km per hour, on the right-hand side of the road, and one woman in a winter coat walks calmly along the sidewalk away from the camera.
-7.0-10.0s SHOT 4, CLOSE-UP of Abylai, 100 mm, eye level, very slow push in: a kind smile comes to his eyes, he answers, a faint breath of steam leaves his mouth. After the last word he waits for the answer with closed lips.
+0.0-3.1s SHOT 1, MEDIUM CLOSE-UP of Abbas, 75 mm, eye level, very slow push in: he sits upright in the black chair exactly as in image 3, forearms on the desk, fingers folded. His black phone lies flat on the desk in front of him on loudspeaker. His face is turned almost straight to the camera, his eyes look just past the RIGHT side of the lens. He greets with a small closed calm smile.
+3.1-6.4s SHOT 2, MEDIUM CLOSE-UP of Abylai, 75 mm, eye level, very slow push in: he stands still on the sidewalk, face turned almost straight to the camera, eyes just past the LEFT side of the lens. He holds a black phone in his RIGHT hand at his RIGHT ear, the phone does not cover the face, the left arm hangs down. He answers with respect and a small smile. A faint breath of steam. Far behind him two blurred cars drive slowly on the right-hand side of the road.
+6.4-10.0s SHOT 3, CLOSE-UP of Abbas, 100 mm, eye level, camera still: same chair, same light, same position, face almost straight to the camera. The smile goes away, he speaks seriously and with compassion. After the last word he closes his lips and waits.
 
-DIRECTOR: experienced film actors, tiny true movements, warm respect between a younger and an older friend. Every action happens once.
-OPERATOR: motivated smooth movement, focus always on the nearest eye, clean composition with the eyes on the upper third.
-LIGHT: large soft warm key from the low sun, faces are the brightest thing in the frame, a clear spark in both eyes. Strong clean golden contour light on hair and shoulders, cold blue fill in the shadows. No film equipment visible.
-PROPORTIONS: normal human proportions, the head fits the body, the car is life-size: its roof is a little higher than Abylai. Each man has two arms and two hands with five fingers, and one phone. Suit, tie, coat and scarf stay the same in every shot.
-Nobody looks into the lens.
-SOUND: quiet room tone in the office, soft distant traffic outside, the two voices clear and close. No music.
-Walls, phone screens and shop fronts are plain. The picture has no text, subtitles or logos.
+ACTING: real, quiet, small movements, natural blinking. No wide grin, no raised forehead, no strong head turns, no big gestures.
+PROPORTIONS: natural human proportions, the head fits the body. Each man has two arms and two hands with five fingers. Abbas has one phone on the desk, Abylai has one phone in his hand. Nobody looks into the lens.
+SOUND: quiet room tone in the office, soft distant traffic on the street, both voices close and clear. No music.
+The picture has no text, no subtitles and no logos. Walls and phone screens are plain.
 ```
