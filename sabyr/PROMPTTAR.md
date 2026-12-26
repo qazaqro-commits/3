@@ -301,3 +301,75 @@ REALISM: real human micro-expressions, real physics, real weight, natural human 
 SOUND: a quiet clean office; the soft hum of the engine; then a deep swelling hum and a mighty warm boom of light, a monstrous roar, a very heavy dull crash of the body on the asphalt, falling debris, a groan. No music.
 The picture has no text except the car plate 095 AHR 17, no subtitles, no logos.
 ```
+
+## 4-бөлік, бірінші жартысы. Бастық жын (Muse Video 2.0, 10 с)
+
+Жаңа ережелер:
+- Күйік, сілекей, қорқыныш туралы тым ауыр сөздерді сүзгі өткізбейді. Сахнаны «фантазиялық фильмдегі әңгіме» деп жұмсақ сипаттаған дұрыс.
+- Дәу жын арық шығып кетпеуі үшін «кең иықты, бұлшықетті, арық емес» деп анық жазылады.
+
+```text
+A 10-second dialogue scene of a big-budget family fantasy feature film, photoreal live-action, vertical 9:16, FOUR shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter, the avenue with big plane trees. The idea: a fantasy giant has lost against the golden light and reports to his king; the king does not shout, he is calm, clever and therefore impressive. Only a conversation.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 24 mm, 75 mm and 100 mm. Crystal clear, rich saturated colours, razor sharp detail, no haze, no noise. Tall OVAL bokeh. Deep clean blacks.
+
+REFERENCES: Image 1 is the scene: the place, the light, the poses and the SIZE of the two fantasy creatures next to each other. Image 2 is the KING, his real face, horns and wings. Image 3 shows the GIANT, his face, skin and dark robe, and the car under the golden dome. Audio 1 is the voice of the giant, but deeper and bigger. Audio 2 is the voice of the king.
+
+THE GIANT: exactly as in image 3: massive shoulders, grey stone-like skin, bald, two short horns, pointed ears, red eyes, long dark robe. He is tired and upset. His right hand is dark like charcoal, small embers glow on it and a thin thread of smoke rises.
+
+THE KING: exactly as in images 1 and 2: a colossus, much bigger still than the giant, so that the kneeling giant reaches only to his knees, as in image 1. Huge curled ram horns, dark charcoal skin with thin glowing lines, amber eyes, big folded leathery wings, old iron armour on the hips and a chain. He hardly moves. He is quiet and majestic, every small movement has enormous weight.
+
+Both look like real physical creatures in an expensive film: practical make-up and prosthetics, skin with pores and wrinkles. No cartoon, no game look. Only these two creatures, no people.
+
+LIGHT: the low sun behind them draws a golden contour light on horns, shoulders and wings; a soft key light from the front shows the faces clearly, every wrinkle readable; a cold blue fill in the shadows. The faces are never lost in the dark.
+
+0.0-2.0s SHOT 1, WIDE, 24 mm, low at the ground, handheld: the framing of image 1. The giant walks in quickly from the left, holding his smoking hand, and drops heavily on his knees in the snow in front of the king, the ground shakes, snow jumps up. The king stands motionless with his back half to us and looks along the avenue, where far away the glowing SUV drives off.
+2.0-5.9s SHOT 2, CLOSE-UP of the GIANT from above, 75 mm, handheld: he looks up at his king, upset and out of breath, lifts the smoking hand to show it and says his line.
+5.9-8.8s SHOT 3, CLOSE-UP of the KING from below, 100 mm, almost still, a very slow push-in: he does not look at the giant, his amber eyes follow the light in the distance. He narrows his eyes, slowly the corner of his mouth rises to a cool, wise smile, and he says his line very quietly and slowly.
+8.8-10.0s SHOT 4, CLOSE-UP of the GIANT, 75 mm: confused, he tilts his head and asks his short question almost in a whisper.
+
+WHO SPEAKS, natural Kazakh pronunciation, lips match the words exactly:
+Shot 2, seconds 2.1 to 5.8, only the giant with the voice of audio 1, very deep, hoarse: "Бастық! Кіре алмадым! Нұры күйдіріп жіберді!"
+Shot 3, seconds 6.2 to 8.7, only the king with the voice of audio 2, very low, calm, slow, almost gentle: "Жақсы адамды жамандықпен азғырмайды."
+Shot 4, seconds 8.9 to 9.7, only the giant, quietly: "Енді немен?"
+When one speaks, the other is silent with closed lips.
+
+CAMERA MOVEMENT: handheld by an operator, restless on the giant, calm and heavy on the king. No steadicam, no gimbal, no drone.
+REALISM: real physics, real weight, natural speed. Nobody looks into the lens. A hand has five fingers.
+SOUND: heavy steps, a dull thud of the knees, breathing, wind in the bare branches, a very deep hum of the king, creaking leather of the wings, the crackle of embers. No music.
+No text, no subtitles, no logos.
+```
+
+## 4-бөлік, екінші жартысы. Бастықтың айласы (Muse Video 2.0, 10 с)
+
+```text
+A 10-second dialogue scene of a big-budget family fantasy feature film, photoreal live-action, vertical 9:16, FOUR shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter, the avenue with big plane trees. The idea: a calm, clever fantasy king explains his quiet plan to his giant servant while a car wrapped in golden light drives away in the distance. Only a conversation.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 24 mm, 75 mm and 100 mm. Crystal clear, rich saturated colours, razor sharp detail, no haze, no noise. Tall OVAL bokeh. Deep clean blacks.
+
+REFERENCES: Image 1 is the scene: the place, the light and the SIZE of the two fantasy creatures next to each other. Image 2 is the KING, his real face, horns and wings. Image 3 shows the GIANT, his face, his very broad muscular body, skin and dark robe. Image 4 is the big dark grey SUV under its golden dome. Audio 1 is the voice of the giant, but deeper and bigger. Audio 2 is the voice of the king.
+
+THE GIANT: exactly as in image 3: massive broad shoulders, thick strong arms, heavy, not thin, grey stone-like skin, bald, two short horns, pointed ears, red eyes, long dark robe. His right hand is dark like charcoal, a thin thread of smoke rises from it.
+
+THE KING: exactly as in images 1 and 2: a colossus, much bigger still than the giant, who reaches only to his waist when standing. Huge curled ram horns, dark charcoal skin with thin glowing lines, amber eyes, big folded leathery wings, old iron armour on the hips and a chain. He hardly moves, quiet and majestic, every small movement has enormous weight.
+
+Both look like real physical creatures in an expensive film: practical make-up and prosthetics, skin with pores and wrinkles. No cartoon, no game look. Only these two creatures, no people.
+
+LIGHT: the low sun behind them draws a thin golden contour light on horns, shoulders and wings, natural, no halo; a soft key light from the front shows the faces clearly, every wrinkle readable; a cold blue fill in the shadows.
+
+0.0-3.8s SHOT 1, CLOSE-UP of the KING from below, 100 mm, a very slow push-in: he looks into the distance after the light, thoughtful and amused. After the first two words he slowly turns his head and looks down at the giant, one eyebrow rises, he says his line.
+3.8-7.0s SHOT 2, EXTREME CLOSE-UP of the KING, 100 mm, only eyes, nose and mouth: he speaks almost in a whisper, slowly; at the end a cold smile. In his amber eyes the tiny golden reflection of the shining car becomes smaller and fades.
+7.0-8.2s SHOT 3, CLOSE-UP of the GIANT, 75 mm: he understands, his eyes grow wide, a slow sly grin appears. He is silent.
+8.2-10.0s SHOT 4, WIDE from behind, 24 mm, low at the ground, handheld: the king opens his huge wings a little, turns to the avenue and takes one heavy step, the ground shakes, snow jumps up from the asphalt; the giant rises and follows him. Far away in front of them the SUV under its golden dome drives calmly along the avenue. The king says his last short words.
+
+WHO SPEAKS, natural Kazakh pronunciation, lips match the words exactly, only the king with the voice of audio 2, very low, calm, almost gentle:
+Shot 1, seconds 0.2 to 3.7: "Өз жақсылығымен. Енді оған біреу жол бермесін."
+Shot 2, seconds 4.0 to 6.9: "Нұрын біз емес, өзі сөндіреді."
+Shot 4, seconds 8.6 to 9.7: "Жүр. Көрсетемін."
+The giant never speaks.
+
+CAMERA MOVEMENT: handheld by an operator, calm and heavy on the king, shaken by his step in shot 4. No steadicam, no gimbal, no drone.
+REALISM: real physics, real weight, natural speed. Nobody looks into the lens. A hand has five fingers.
+SOUND: wind in the bare branches, a very deep hum of the king, creaking leather of the wings, one very heavy step that shakes the ground, rattling of snow and small stones. No music.
+No text, no subtitles, no logos.
+```
