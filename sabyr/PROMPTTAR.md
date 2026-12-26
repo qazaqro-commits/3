@@ -373,3 +373,126 @@ REALISM: real physics, real weight, natural speed. Nobody looks into the lens. A
 SOUND: wind in the bare branches, a very deep hum of the king, creaking leather of the wings, one very heavy step that shakes the ground, rattling of snow and small stones. No music.
 No text, no subtitles, no logos.
 ```
+
+## 2-бөлікке қосымша. Бірінші көлік рахмет айтады (5 с)
+
+```text
+A 5-second moment of a realistic big-budget feature film, live-action, vertical 9:16, TWO shots with a hard cut. Evening magic hour in Shymkent, Kazakhstan, light winter. The idea: a kind driver has just let another car in; it thanks him by blinking its hazard lights, and he is sincerely happy about it.
+
+LOOK: ARRI Alexa 35, real 2x anamorphic prime lenses, crystal clear, natural rich colours, razor sharp, tall OVAL bokeh. A real film with a real actor, no cartoon, no game look, no plastic skin.
+
+REFERENCES: Image 1 is the photo collage of ABYLAI. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 shows exactly the white hatchback, the windscreen view and the street of shot 1. Audio 1 is his voice.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: same head and jaw, thick straight dark eyebrows, narrow dark brown eyes, nose, lips, dark mole on his left cheek, short black hair combed to the side, no beard. Not fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt. He sits on the LEFT side at the wheel.
+
+LIGHT ON THE FACE: a very large soft key light from the front, clean fresh natural skin with fine pores, bright eyes with a clear spark, a thin warm golden contour light on hair, ear and shoulder. No stripes or spots of shadow.
+
+0.0-1.6s SHOT 1, his view through the windscreen, 32 mm, the framing of image 4: the white hatchback drives calmly ahead at the same slow speed, a safe distance away; both orange hazard lights at the back blink together three times, clearly visible, warm reflections on the wet asphalt.
+1.6-5.0s SHOT 2, CLOSE-UP of ABYLAI, 75 mm: he sees the blinking and is touched, a small nod to the car ahead, his eyes begin to smile first, then the mouth; he speaks and at the end laughs softly and warmly.
+
+WHO SPEAKS, natural Kazakh pronunciation, every word clear and unhurried, lips match exactly, voice of audio 1, a warm cheerful melody that rises at the end:
+Seconds 1.8 to 4.4, only Abylai: "Аварийка жақты. Рақмет айтып жатыр!" Then a short soft laugh.
+
+REALISM: the cars have real mass and move slowly and smoothly on their suspension, wheels turn correctly, tyres stay on the road, real gravity. Natural small human movements, blinking, breathing. Nobody looks into the lens.
+CAMERA: calm handheld, breathing lightly.
+SOUND: soft engine hum, quiet ticking, tyres on wet asphalt. No music. No text, no subtitles, no logos.
+```
+
+## 5-бөлік, түзетілген. Екінші көлік қысып кіреді (10 с)
+
+```text
+A 10-second scene of a realistic big-budget feature film, live-action, vertical 9:16, FIVE shots with hard cuts at the given seconds. Evening magic hour in Shymkent, Kazakhstan, light winter, slow dense city traffic. The idea: a car squeezes in front of a kind driver in an everyday, slightly awkward way. He lets it in and waits for a thank-you with the hazard lights. They stay dark. First he does not understand, then he is offended, then angry. Everything is told by his look.
+
+LOOK: ARRI Alexa 35, real 2x anamorphic prime lenses, crystal clear, natural rich colours, razor sharp, tall OVAL bokeh. A real film with a real actor, no cartoon, no game look, no plastic skin.
+
+REFERENCES: Image 1 is the photo collage of ABYLAI. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 shows exactly the light blue SEDAN with the plate 417 KBM 17, the windscreen view and the street. Audio 1 is his voice.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: same head and jaw, thick straight dark eyebrows, narrow dark brown eyes, nose, lips, dark mole on his left cheek, short black hair combed to the side, no beard. Not fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt. He sits on the LEFT side at the wheel, both hands on the wheel.
+
+LIGHT ON THE FACE: a very large soft key light from the front, clean fresh natural skin with fine pores, bright eyes with a clear spark, a thin warm golden contour light on hair, ear and shoulder. No stripes or spots of shadow.
+
+0.0-2.6s SHOT 1, his view through the windscreen, 32 mm: slow traffic, about 15 km/h. From the left lane the light blue sedan moves over slowly and a little awkwardly into the gap in front, like ordinary cars do in a traffic jam, carefully, without a turn signal. Abylai gently slows down and gives it room. The cars NEVER touch, there is always more than a metre between them, no braking hard, no danger. The sedan settles into the lane and rolls on calmly.
+2.6-3.8s SHOT 2, CLOSE-UP of ABYLAI, 75 mm, silent: he looks at the sedan, waiting, a trace of a smile, slightly raised eyebrows, his eyes move from one rear light to the other.
+3.8-4.8s SHOT 3, DETAIL, 100 mm: the back of the light blue sedan with the plate 417 KBM 17, both rear lamps in focus, dark, no orange light, no blinking; it simply drives on.
+4.8-8.2s SHOT 4, CLOSE-UP of ABYLAI, 75 mm: the smile disappears, he narrows his eyes, does not understand, tilts his head a little, one short breath through the nose; he speaks, first puzzled, then offended, with one small gesture of the open hand towards the road.
+8.2-10.0s SHOT 5, EXTREME CLOSE-UP of ABYLAI, 100 mm, only eyes to mouth: the eyebrows come together, the jaw tightens, the look becomes hard; he says the last words quietly through his teeth, angry.
+
+WHO SPEAKS, natural Kazakh pronunciation, every word clear, unhurried, with small natural pauses, lips match exactly, only Abylai with the voice of audio 1:
+Shot 4, seconds 5.0 to 6.5, puzzled, the melody rises: "Неге аварийка жақпайды?"
+Shot 4, seconds 6.7 to 8.1, offended, firmer: "Неге рақмет айтпайды?"
+Shot 5, seconds 8.5 to 9.7, low, angry, the melody falls: "Көрсетейін мен оған!"
+
+REALISM: the cars have real mass and inertia, move slowly and smoothly on their suspension, wheels turn correctly, tyres stay on the road, real gravity, real distances. Natural small human movements, blinking, breathing, no exaggerated grimaces. Nobody looks into the lens. A hand has five fingers.
+CAMERA: calm handheld, breathing lightly, a little more tense at the end.
+SOUND: soft engine hum, tyres on wet asphalt, city traffic, his breath, at the end the leather of the wheel creaks. No crash, no screeching. No music.
+No text except the plate 417 KBM 17, no subtitles, no logos.
+```
+
+## 6-бөлік, бірінші жартысы. Азғыру (12 с)
+
+```text
+A 12-second dialogue scene of a realistic big-budget family fantasy feature film, live-action, vertical 9:16, FOUR shots with hard cuts at the given seconds. Inside a big SUV driving slowly in evening traffic in Shymkent, Kazakhstan, magic hour, light winter. The idea: two fantasy creatures, invisible to the driver, whisper like his own thoughts; an offended good man listens to them. Only a conversation.
+
+LOOK: ARRI Alexa 35, real 2x anamorphic prime lenses, crystal clear, natural rich colours, razor sharp, tall OVAL bokeh. A real film, no cartoon, no game look, no plastic skin.
+
+REFERENCES: Image 1 is the photo collage of ABYLAI. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 shows the GIANT, only his face, body and robe. Image 5 is the KING, his face and horns. Audio 1 is the voice of Abylai, audio 2 the voice of the giant, but deeper, audio 3 the voice of the king.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: same head and jaw, thick straight dark eyebrows, narrow dark brown eyes, nose, lips, dark mole on his left cheek, short black hair combed to the side, no beard. Not fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt. Left-hand drive, he sits on the LEFT side, hands on the wheel. He never looks at the creatures.
+THE GIANT: exactly as in image 4: very broad muscular shoulders, not thin, grey stone-like skin, bald, two short horns, red eyes, dark robe. He sits squeezed into the front passenger seat, his head bent under the roof.
+THE KING: exactly as in image 5: huge curled ram horns, dark charcoal skin with thin glowing lines, amber eyes. A colossus who fills the whole back seat. Quiet, calm, majestic.
+Both look like real physical creatures with weight: practical make-up and prosthetics, pores and wrinkles; the seats sink under them.
+
+LIGHT: a very large soft key light from the front on Abylai's face, clean fresh natural skin, bright eyes, thin warm golden contour light on hair, ear and shoulder, no stripes or spots of shadow. Golden evening in the windows. The faint golden shimmer at the windows slowly gets weaker, all faces stay clearly readable.
+
+0.0-3.8s SHOT 1, TWO-SHOT from the dashboard, 32 mm: Abylai drives slowly, frowning, looks ahead at the road. The giant leans to his ear, points with one heavy finger through the windscreen at the car ahead and whispers.
+3.8-7.6s SHOT 2, 75 mm: Abylai sharp in front, behind his shoulder two amber eyes light up in the dark, the face and huge horns of the king come slowly forward into the light; he speaks softly, like a wise friend.
+7.6-9.2s SHOT 3, CLOSE-UP of ABYLAI, 75 mm: hurt, he shakes his head slightly and speaks to himself.
+9.2-12.0s SHOT 4, CLOSE-UP, 100 mm: the king's mouth close to Abylai's ear, he says the last words almost in a whisper; Abylai's jaw tightens, his look becomes hard.
+
+WHO SPEAKS, natural Kazakh pronunciation, every word clear, unhurried, with small natural pauses, lips match exactly:
+Shot 1, seconds 0.3 to 3.7, only the giant, audio 2, sly hoarse whisper: "Мынаны қарашы. Аварийка жақпады. Рақметі де жоқ."
+Shot 2, seconds 4.0 to 7.4, only the king, audio 3, very low, slow: "Сен оған жол бердің. Ол саған бір кнопканы қимады."
+Shot 3, seconds 7.8 to 9.1, only Abylai, audio 1, offended: "Сонша қиын ба?!"
+Shot 4, seconds 9.5 to 11.7, only the king, audio 3, very quiet, cold: "Қиын емес. Сені менсінбейді."
+When one speaks, the others keep their lips closed.
+
+CAMERA: calm handheld, close, breathing.
+REALISM: real human micro-expressions, real gravity and weight, natural speed, no exaggerated grimaces. Nobody looks into the lens. A hand has five fingers.
+SOUND: soft engine, tyres on wet asphalt, creaking leather seat, a very deep hum when the king appears. No music.
+No text, no subtitles, no logos.
+```
+
+## 6-бөлік, екінші жартысы. Нұр сөнеді (12 с)
+
+```text
+A 12-second dialogue scene of a realistic big-budget family fantasy feature film, live-action, vertical 9:16, FIVE shots with hard cuts at the given seconds. A big dark grey SUV in evening traffic in Shymkent, Kazakhstan, magic hour, light winter. The idea: an offended good man gives in to his anger, and by this his own golden light goes out. The two fantasy creatures are invisible to him.
+
+LOOK: ARRI Alexa 35, real 2x anamorphic prime lenses, crystal clear, natural rich colours, razor sharp, tall OVAL bokeh. A real film, no cartoon, no game look, no plastic skin.
+
+REFERENCES: Image 1 is the photo collage of ABYLAI. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 shows the GIANT, the dark grey SUV with the plate 095 AHR 17, the golden dome and the street. Image 5 is the KING, his face and horns. Audio 1 is the voice of the giant, but deeper, audio 2 the voice of the king.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: same head and jaw, thick straight dark eyebrows, narrow dark brown eyes, nose, lips, dark mole on his left cheek, short black hair combed to the side, no beard. Not fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt. Left-hand drive, he sits on the LEFT side. He is silent in this scene.
+THE GIANT: exactly as in image 4: very broad muscular shoulders, not thin, grey stone-like skin, bald, two short horns, red eyes, dark robe; squeezed into the front passenger seat, his head bent under the roof.
+THE KING: exactly as in image 5: huge curled ram horns, dark charcoal skin with thin glowing lines, amber eyes; a colossus who fills the back seat. Quiet, calm, majestic.
+Both look like real physical creatures with weight: practical make-up and prosthetics, pores and wrinkles.
+
+LIGHT: a very large soft key light on Abylai's face, clean natural skin, bright eyes, a contour light on hair, ear and shoulder, no stripes or spots of shadow. At first warm and golden; when the golden light goes out in shot 4, everything changes to cool blue, but all faces stay clearly readable.
+
+0.0-2.4s SHOT 1, 75 mm: the giant in the passenger seat, close to Abylai's shoulder, nods at the car ahead and speaks mockingly; Abylai, sharp in front, stares at the road.
+2.4-5.6s SHOT 2, CLOSE-UP, 100 mm: the king's face right behind Abylai's shoulder, he whispers slowly into his ear; Abylai's nostrils widen, his jaw tightens.
+5.6-7.4s SHOT 3, INSERT, 100 mm: Abylai's hands squeeze the steering wheel, the knuckles turn white, the leather creaks; the king is heard, not seen.
+7.4-9.4s SHOT 4, WIDE from outside, 24 mm, low at the kerb: the SUV rolls along the avenue with real weight, cracks run over the golden dome, it flickers like a dying lamp, breaks into thousands of glowing splinters that fall on the asphalt and go out. The street turns cool and blue.
+9.4-12.0s SHOT 5, view to the back and passenger seat, 75 mm, cool light: the king leans back satisfied, slowly turns his head to the giant and speaks almost inaudibly with a cold smile; the giant nods and grins.
+
+WHO SPEAKS, natural Kazakh pronunciation, every word clear, unhurried, lips match exactly:
+Shot 1, seconds 0.3 to 2.3, only the giant, audio 1, mocking: "Жолды әкесі сатып алғандай!"
+Shot 2, seconds 2.7 to 5.4, only the king, audio 2, very low, slow: "Ол сені басынып тұр. Кім ол сонша?"
+Shot 3, seconds 6.1 to 7.2, only the king, audio 2, cold and short: "Орнына қой."
+Shot 5, seconds 9.8 to 11.7, only the king, audio 2, almost a whisper: "Көрдің бе? Өзі сөндірді."
+Nobody else speaks.
+
+CAMERA: calm handheld, close, more restless when the light goes out.
+REALISM: real human micro-expressions, real gravity and weight, natural speed, no exaggerated grimaces. Nobody looks into the lens. A hand has five fingers.
+SOUND: soft engine, creaking leather, cracking and falling of glass, then a sudden silence, a very deep hum of the king. No music.
+No text except the car plate, no subtitles, no logos.
+```
