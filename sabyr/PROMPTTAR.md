@@ -231,3 +231,73 @@ REALISM: real physics, no cartoon, no game look, no time lapse, nothing speeded 
 SOUND: shot 1: quiet cabin, soft slow clicking of a turn signal. Shots 2 to 4: ground-shaking heavy steps, very deep dull thuds like a giant drum and a battering ram at every blow, electric crackle, a low terrifying growl and breathing. Shot 5: sudden silence, only a quiet breath. No music.
 The picture has no text except the car plates, no subtitles, no logos.
 ```
+
+
+## 3-бөлік, бірінші жартысы. Аббастың қоңырауы (Muse Video 2.0, 10 с)
+
+Жаңа ережелер:
+- Аббастың беті түсірілгенде түпнұсқа фотоның көк қабырғасы кадрға еніп кетуі мүмкін. Келесіде бекітілген кеңсе кадры ғана тіркеледі, промптта қабырға түгел ағаш деп жазылады.
+- Аббастың даусы бірдей болуы үшін бірінші жартысынан алынған дауыс үлгісі тіркеледі.
+
+```text
+A 10-second sequence of a big-budget feature film, photoreal live-action, vertical 9:16, FOUR shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter. A warm phone call between two good friends: Abylai drives his car, Abbas calls him from his office.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 50 mm, 75 mm and 100 mm macro. Crystal clear, bright, vivid, clean aesthetic picture with rich colours, razor sharp detail, no haze, no noise. Tall OVAL bokeh. Deep clean blacks.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 shows the interior of his car and the phone in the holder on the dashboard. Image 5 is ABBAS in his office: his face, suit, tie, watch, pose, desk and room exactly as they must be. Images 6 and 7 are the real face of Abbas. Audio 1 is the voice of Abylai.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. His face is exactly as in image 2, no beard. Do not make him fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt fastened. He drives a left-hand drive SUV, he sits on the LEFT side, both hands on the wheel. He never holds a phone.
+
+ABBAS: a different man, exactly the real man of images 5, 6 and 7, recognisable at first sight: the same shape of the head, forehead and jaw, the same eyebrows, dark brown eyes, nose, lips, the same short dark hair with the fringe brushed forward. His face is exactly as in images 6 and 7, clean-shaven. Do not make him fuller, thinner, older or younger. Navy checked suit, white shirt, dark tie with small red dots, blue watch strap. He sits at his desk in a leather chair and holds the phone at his ear with his left hand, as in image 5. Behind him, far out of focus, the flag of Kazakhstan, walnut panels, a bookcase and the window at sunset. On the desk stand the small white pennant and the notebook exactly as in image 5, they do not move and do not change.
+
+FILM LIGHT ON BOTH FACES: they look like leading actors in an expensive feature film. A very large soft key light from the front wraps evenly around the whole face, clean, fresh, luminous natural skin with fine pores; soft fill opens the eye sockets and the chin; a warm golden contour light from behind draws a thin bright line on hair, ear, neck and shoulder; a clear round spark in both eyes. The face is the brightest thing in the frame, the background is a little darker. No stripes and no spots of shadow on the faces. No film equipment visible.
+
+0.0-1.5s SHOT 1, 100 mm macro: the black smartphone in its holder on the dashboard of Abylai's car, it rings and vibrates, its screen glows softly out of focus, a finger of his right hand taps it once and goes back to the wheel. Behind it golden bokeh of the street.
+1.5-4.4s SHOT 2, MEDIUM, 50 mm, the framing of image 5, handheld, calm: Abbas with the phone at his ear, his face opens in a sincere warm smile and he says his first line.
+4.4-7.0s SHOT 3, CLOSE-UP of ABYLAI at the wheel, 75 mm, he drives slowly, the street glides calmly past the windows: he recognises the voice, is glad, smiles, glances for a moment at the phone, then back at the road, and answers.
+7.0-10.0s SHOT 4, CLOSE-UP of ABBAS, 75 mm: he nods gratefully, then becomes a little more serious and kind, leans slightly forward and says his second line.
+
+WHO SPEAKS, natural Kazakh pronunciation, lips match the words exactly, calm natural speed: 
+Shot 2, seconds 1.7 to 4.3, only Abbas, a warm, confident, friendly male voice of a 35-year-old man, a little deeper than Abylai: "Алло, Абылай бауырым! Ассалаумағалейкум!"
+Shot 3, seconds 4.6 to 6.9, only Abylai with the voice of audio 1, joyful and respectful: "Уағалейкумассалам, Абеке! Қалайсыз?"
+Shot 4, seconds 7.2 to 9.8, only Abbas, the same voice as in shot 2: "Шүкір. Бізде бір қайырымдылық іс бар еді."
+When one speaks, the other is silent.
+
+CAMERA MOVEMENT: handheld by an operator, calm, alive and breathing, a very slow push-in on the faces. No steadicam, no gimbal, no drone.
+REALISM: real human micro-expressions, natural blinking, natural human speed. Nobody looks into the lens. A hand has five fingers. The two men are clearly two different people.
+SOUND: shot 1 a simple phone ringtone and a soft tap; in the office a quiet clean room; in the car the soft hum of the engine. No music.
+No subtitles, no added text; the only writing is what already stands on the pennant and the notebook in image 5.
+```
+
+## 3-бөлік, екінші жартысы. Нұр көшеге төгіледі (Muse Video 2.0, 10 с)
+
+```text
+A 10-second sequence of a big-budget dark fantasy feature film, photoreal live-action, vertical 9:16, FOUR shots with hard cuts at the given seconds. Magic hour in Shymkent, Kazakhstan, light winter. The second half of a warm phone call: Abbas asks his friend Abylai to help a family in need, Abylai agrees at once with joy, and from this good deed the golden light around his car bursts out over the whole street and knocks down the giant jinn.
+
+LENS AND CAMERA LOOK: ARRI Alexa 35 with real 2x anamorphic prime lenses, 24 mm, 32 mm and 75 mm. Crystal clear, bright, vivid, clean aesthetic picture with rich colours, razor sharp detail, no haze, no noise. Tall OVAL bokeh. Deep clean blacks.
+
+REFERENCES: Image 1 is the original photo collage of ABYLAI: full body, face, profile. Image 2 is his real face from the front. Image 3 shows his clothes, his place in the car and the LIGHT on his face. Image 4 is ABBAS in his office: suit, tie, watch, pose, desk and room exactly as they must be. Image 5 is the close-up of ABBAS, exactly his face and exactly the framing of shot 1. Image 6 shows Abylai's SUV under the golden dome, the street and the GIANT JINN with his true size. Audio 1 is the voice of Abylai, audio 2 is the voice of Abbas.
+
+ABYLAI: exactly the real man of images 1 and 2, recognisable at first sight: the same shape of the head and jaw, the same thick straight dark eyebrows, narrow dark brown eyes, nose, lips, the dark mole on his left cheek, the short black hair combed to the side. His face is exactly as in image 2, no beard. Do not make him fuller, thinner, older or younger. Dark grey wool coat, black scarf, navy sweater, seat belt fastened. He drives a left-hand drive SUV, he sits on the LEFT side, both hands on the wheel. He never holds a phone.
+
+ABBAS: a different man, exactly the real man of images 4 and 5, recognisable at first sight: the same shape of the head, forehead and jaw, eyebrows, dark brown eyes, nose, lips, the same short dark hair with the fringe brushed forward, clean-shaven. Do not make him fuller, thinner, older or younger. Navy checked suit, white shirt, dark tie with small red dots, blue watch strap, the phone at his ear in his left hand. Behind him only the room of images 4 and 5: brown walnut panels everywhere, the blurred flag of Kazakhstan, warm light slots, a bookcase. All walls are brown walnut; there is no blue wall and no emblem. The background does not change during the shot.
+
+THE GIANT JINN: only ONE, exactly as in image 6, about three and a half metres tall, almost twice as high as the SUV, massive shoulders, grey cracked skin, bald, two horns, burning red eyes, sleeveless torn black robe. Enormously heavy, like a real giant weighing a ton. People do not see him.
+
+FILM LIGHT ON BOTH FACES: they look like leading actors in an expensive feature film. A very large soft key light from the front wraps evenly around the whole face, clean, fresh, luminous natural skin with fine pores; soft fill opens the eye sockets and the chin; a warm golden contour light from behind draws a thin bright line on hair, ear, neck and shoulder; a clear round spark in both eyes. The face is the brightest thing in the frame, the background is a little darker. No stripes and no spots of shadow on the faces. No film equipment visible.
+
+0.0-4.9s SHOT 1, CLOSE-UP of ABBAS, 75 mm, the framing of image 5, one long quiet shot: sincere, serious and kind, he speaks from the heart, a small nod, at the end a warm smile.
+4.9-7.2s SHOT 2, CLOSE-UP of ABYLAI at the wheel, 75 mm, he drives slowly, the street glides calmly past: he answers at once with joy and determination, a bright smile. While he speaks a warm golden light begins to glow from his chest and lights up his face from below.
+7.2-8.5s SHOT 3, WIDE, 24 mm, low at the kerb, handheld: the SUV with the golden dome rolls slowly along the street, the giant jinn stands beside it with his fist raised for a blow. The dome flares up, a mighty wave of golden light bursts out of it in all directions, floods the asphalt, the trees and the houses, and hits the giant in the chest; he is lifted off his feet and hurled backwards.
+8.5-10.0s SHOT 4, 32 mm, low on the ground, handheld: the giant crashes with his whole weight on his back on the wet asphalt away from the car, the ground shakes, snow, leaves and splinters of asphalt fly up, he rolls over heavily once and stays lying on his side, groaning, shielding his eyes from the light. Far behind him the glowing car drives calmly away.
+
+WHO SPEAKS, natural Kazakh pronunciation, lips match the words exactly, calm natural speed:
+Shot 1, seconds 0.2 to 4.8, only Abbas with the voice of audio 2: "Бір мұқтаж отбасы бар. Соған барып қайтсаңыз. Жігіттер болып қолдап жіберейік."
+Shot 2, seconds 5.0 to 7.1, only Abylai with the voice of audio 1: "Болды, Абеке, әрине! Қазір барамын."
+In shots 3 and 4 nobody speaks, only the giant roars and groans without words.
+
+CAMERA MOVEMENT: handheld by an operator, calm and breathing on the faces, violently shaken by the wave and the fall in shots 3 and 4. No steadicam, no gimbal, no drone.
+REALISM: real human micro-expressions, real physics, real weight, natural human speed, no cartoon, no game look. Nobody looks into the lens. A hand has five fingers. The two men are clearly two different people.
+SOUND: a quiet clean office; the soft hum of the engine; then a deep swelling hum and a mighty warm boom of light, a monstrous roar, a very heavy dull crash of the body on the asphalt, falling debris, a groan. No music.
+The picture has no text except the car plate 095 AHR 17, no subtitles, no logos.
+```
